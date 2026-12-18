@@ -1,0 +1,260 @@
+{
+    "variants":  {
+                     "facing=up,layers=1":  {
+                                                "model":  "framedblockslite:block/copycat_layer_1",
+                                                "uvlock":  true
+                                            },
+                     "facing=down,layers=1":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_1",
+                                                  "uvlock":  true,
+                                                  "x":  180
+                                              },
+                     "facing=south,layers=1":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_1",
+                                                   "uvlock":  true,
+                                                   "x":  90
+                                               },
+                     "facing=north,layers=1":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_1",
+                                                   "uvlock":  true,
+                                                   "x":  90,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=1":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_1",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  90
+                                              },
+                     "facing=east,layers=1":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_1",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  270
+                                              },
+                     "facing=up,layers=2":  {
+                                                "model":  "framedblockslite:block/copycat_layer_2",
+                                                "uvlock":  true
+                                            },
+                     "facing=down,layers=2":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_2",
+                                                  "uvlock":  true,
+                                                  "x":  180
+                                              },
+                     "facing=south,layers=2":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_2",
+                                                   "uvlock":  true,
+                                                   "x":  90
+                                               },
+                     "facing=north,layers=2":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_2",
+                                                   "uvlock":  true,
+                                                   "x":  90,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=2":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_2",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  90
+                                              },
+                     "facing=east,layers=2":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_2",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  270
+                                              },
+                     "facing=up,layers=3":  {
+                                                "model":  "framedblockslite:block/copycat_layer_3",
+                                                "uvlock":  true
+                                            },
+                     "facing=down,layers=3":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_3",
+                                                  "uvlock":  true,
+                                                  "x":  180
+                                              },
+                     "facing=south,layers=3":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_3",
+                                                   "uvlock":  true,
+                                                   "x":  90
+                                               },
+                     "facing=north,layers=3":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_3",
+                                                   "uvlock":  true,
+                                                   "x":  90,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=3":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_3",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  90
+                                              },
+                     "facing=east,layers=3":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_3",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  270
+                                              },
+                     "facing=up,layers=4":  {
+                                                "model":  "framedblockslite:block/copycat_layer_4",
+                                                "uvlock":  true
+                                            },
+                     "facing=down,layers=4":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_4",
+                                                  "uvlock":  true,
+                                                  "x":  180
+                                              },
+                     "facing=south,layers=4":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_4",
+                                                   "uvlock":  true,
+                                                   "x":  90
+                                               },
+                     "facing=north,layers=4":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_4",
+                                                   "uvlock":  true,
+                                                   "x":  90,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=4":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_4",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  90
+                                              },
+                     "facing=east,layers=4":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_4",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  270
+                                              },
+                     "facing=up,layers=5":  {
+                                                "model":  "framedblockslite:block/copycat_layer_5",
+                                                "uvlock":  true
+                                            },
+                     "facing=down,layers=5":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_5",
+                                                  "uvlock":  true,
+                                                  "x":  180
+                                              },
+                     "facing=south,layers=5":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_5",
+                                                   "uvlock":  true,
+                                                   "x":  90
+                                               },
+                     "facing=north,layers=5":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_5",
+                                                   "uvlock":  true,
+                                                   "x":  90,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=5":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_5",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  90
+                                              },
+                     "facing=east,layers=5":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_5",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  270
+                                              },
+                     "facing=up,layers=6":  {
+                                                "model":  "framedblockslite:block/copycat_layer_6",
+                                                "uvlock":  true
+                                            },
+                     "facing=down,layers=6":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_6",
+                                                  "uvlock":  true,
+                                                  "x":  180
+                                              },
+                     "facing=south,layers=6":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_6",
+                                                   "uvlock":  true,
+                                                   "x":  90
+                                               },
+                     "facing=north,layers=6":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_6",
+                                                   "uvlock":  true,
+                                                   "x":  90,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=6":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_6",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  90
+                                              },
+                     "facing=east,layers=6":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_6",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  270
+                                              },
+                     "facing=up,layers=7":  {
+                                                "model":  "framedblockslite:block/copycat_layer_7",
+                                                "uvlock":  true
+                                            },
+                     "facing=down,layers=7":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_7",
+                                                  "uvlock":  true,
+                                                  "x":  180
+                                              },
+                     "facing=south,layers=7":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_7",
+                                                   "uvlock":  true,
+                                                   "x":  90
+                                               },
+                     "facing=north,layers=7":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_7",
+                                                   "uvlock":  true,
+                                                   "x":  90,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=7":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_7",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  90
+                                              },
+                     "facing=east,layers=7":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_7",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  270
+                                              },
+                     "facing=up,layers=8":  {
+                                                "model":  "framedblockslite:block/copycat_layer_8",
+                                                "uvlock":  true
+                                            },
+                     "facing=down,layers=8":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_8",
+                                                  "uvlock":  true,
+                                                  "x":  180
+                                              },
+                     "facing=south,layers=8":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_8",
+                                                   "uvlock":  true,
+                                                   "x":  90
+                                               },
+                     "facing=north,layers=8":  {
+                                                   "model":  "framedblockslite:block/copycat_layer_8",
+                                                   "uvlock":  true,
+                                                   "x":  90,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=8":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_8",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  90
+                                              },
+                     "facing=east,layers=8":  {
+                                                  "model":  "framedblockslite:block/copycat_layer_8",
+                                                  "uvlock":  true,
+                                                  "x":  90,
+                                                  "y":  270
+                                              }
+                 }
+}

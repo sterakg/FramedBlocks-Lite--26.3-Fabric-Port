@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/lever_on",
+  "textures": {
+    "particle": "framedblockslite:block/framed_block",
+    "base": "framedblockslite:block/framed_block",
+    "lever": "framedblockslite:block/framed_block"
+  }
+}

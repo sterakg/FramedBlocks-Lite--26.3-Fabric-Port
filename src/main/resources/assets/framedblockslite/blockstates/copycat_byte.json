@@ -1,0 +1,68 @@
+{
+    "multipart":  [
+                      {
+                          "when":  {
+                                       "bottom_northwest":  "true"
+                                   },
+                          "apply":  {
+                                        "model":  "framedblockslite:block/copycat_byte_bottom_northwest"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "bottom_northeast":  "true"
+                                   },
+                          "apply":  {
+                                        "model":  "framedblockslite:block/copycat_byte_bottom_northeast"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "bottom_southwest":  "true"
+                                   },
+                          "apply":  {
+                                        "model":  "framedblockslite:block/copycat_byte_bottom_southwest"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "bottom_southeast":  "true"
+                                   },
+                          "apply":  {
+                                        "model":  "framedblockslite:block/copycat_byte_bottom_southeast"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "top_northwest":  "true"
+                                   },
+                          "apply":  {
+                                        "model":  "framedblockslite:block/copycat_byte_top_northwest"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "top_northeast":  "true"
+                                   },
+                          "apply":  {
+                                        "model":  "framedblockslite:block/copycat_byte_top_northeast"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "top_southwest":  "true"
+                                   },
+                          "apply":  {
+                                        "model":  "framedblockslite:block/copycat_byte_top_southwest"
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "top_southeast":  "true"
+                                   },
+                          "apply":  {
+                                        "model":  "framedblockslite:block/copycat_byte_top_southeast"
+                                    }
+                      }
+                  ]
+}

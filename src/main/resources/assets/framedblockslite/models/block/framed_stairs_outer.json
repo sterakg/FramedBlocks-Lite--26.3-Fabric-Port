@@ -1,0 +1,8 @@
+{
+    "textures":  {
+                     "bottom":  "framedblockslite:block/framed_block",
+                     "top":  "framedblockslite:block/framed_block",
+                     "side":  "framedblockslite:block/framed_block"
+                 },
+    "parent":  "minecraft:block/outer_stairs"
+}

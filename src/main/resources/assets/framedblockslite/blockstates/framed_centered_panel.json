@@ -1,0 +1,13 @@
+{
+    "variants":  {
+                     "axis=z":  {
+                                    "model":  "framedblockslite:block/framed_centered_panel",
+                                    "uvlock":  true
+                                },
+                     "axis=x":  {
+                                    "y":  90,
+                                    "uvlock":  true,
+                                    "model":  "framedblockslite:block/framed_centered_panel"
+                                }
+                 }
+}

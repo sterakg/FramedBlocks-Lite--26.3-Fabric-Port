@@ -1,0 +1,11 @@
+{
+    "ingredients":  [
+                        "framedblockslite:framed_cube",
+                        "minecraft:glowstone_dust"
+                    ],
+    "result":  {
+                   "id":  "framedblockslite:framed_glowing_cube",
+                   "count":  1
+               },
+    "type":  "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,10 @@
+{
+    "variants":  {
+                     "powered=true":  {
+                                          "model":  "framedblockslite:block/framed_pressure_plate_down"
+                                      },
+                     "powered=false":  {
+                                           "model":  "framedblockslite:block/framed_pressure_plate"
+                                       }
+                 }
+}

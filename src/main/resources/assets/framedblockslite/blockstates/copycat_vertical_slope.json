@@ -1,0 +1,23 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "framedblockslite:block/copycat_vertical_slope",
+                                          "uvlock":  true
+                                      },
+                     "facing=east":  {
+                                         "y":  90,
+                                         "uvlock":  true,
+                                         "model":  "framedblockslite:block/copycat_vertical_slope"
+                                     },
+                     "facing=south":  {
+                                          "y":  180,
+                                          "uvlock":  true,
+                                          "model":  "framedblockslite:block/copycat_vertical_slope"
+                                      },
+                     "facing=west":  {
+                                         "y":  270,
+                                         "uvlock":  true,
+                                         "model":  "framedblockslite:block/copycat_vertical_slope"
+                                     }
+                 }
+}

@@ -1,0 +1,16 @@
+{
+    "key":  {
+                "S":  "minecraft:stick",
+                "P":  "#minecraft:planks"
+            },
+    "pattern":  [
+                    "PSP",
+                    "S S",
+                    "PSP"
+                ],
+    "result":  {
+                   "id":  "framedblockslite:framed_cube",
+                   "count":  8
+               },
+    "type":  "minecraft:crafting_shaped"
+}

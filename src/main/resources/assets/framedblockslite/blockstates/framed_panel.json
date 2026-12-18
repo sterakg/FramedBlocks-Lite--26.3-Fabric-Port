@@ -1,0 +1,23 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "framedblockslite:block/framed_panel",
+                                          "uvlock":  true
+                                      },
+                     "facing=east":  {
+                                         "y":  90,
+                                         "uvlock":  true,
+                                         "model":  "framedblockslite:block/framed_panel"
+                                     },
+                     "facing=south":  {
+                                          "y":  180,
+                                          "uvlock":  true,
+                                          "model":  "framedblockslite:block/framed_panel"
+                                      },
+                     "facing=west":  {
+                                         "y":  270,
+                                         "uvlock":  true,
+                                         "model":  "framedblockslite:block/framed_panel"
+                                     }
+                 }
+}

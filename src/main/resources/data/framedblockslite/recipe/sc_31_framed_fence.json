@@ -1,0 +1,8 @@
+{
+    "ingredient":  "framedblockslite:framed_cube",
+    "result":  {
+                   "id":  "framedblockslite:framed_fence",
+                   "count":  2
+               },
+    "type":  "minecraft:stonecutting"
+}

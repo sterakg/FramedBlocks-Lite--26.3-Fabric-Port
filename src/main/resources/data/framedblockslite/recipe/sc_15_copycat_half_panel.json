@@ -1,0 +1,8 @@
+{
+    "ingredient":  "framedblockslite:framed_cube",
+    "result":  {
+                   "id":  "framedblockslite:copycat_half_panel",
+                   "count":  4
+               },
+    "type":  "minecraft:stonecutting"
+}

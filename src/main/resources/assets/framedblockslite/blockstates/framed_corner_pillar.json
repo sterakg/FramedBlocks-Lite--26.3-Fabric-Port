@@ -1,0 +1,23 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "framedblockslite:block/framed_corner_pillar",
+                                          "uvlock":  true
+                                      },
+                     "facing=east":  {
+                                         "y":  90,
+                                         "uvlock":  true,
+                                         "model":  "framedblockslite:block/framed_corner_pillar"
+                                     },
+                     "facing=south":  {
+                                          "y":  180,
+                                          "uvlock":  true,
+                                          "model":  "framedblockslite:block/framed_corner_pillar"
+                                      },
+                     "facing=west":  {
+                                         "y":  270,
+                                         "uvlock":  true,
+                                         "model":  "framedblockslite:block/framed_corner_pillar"
+                                     }
+                 }
+}

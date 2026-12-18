@@ -1,0 +1,8 @@
+{
+    "ingredient":  "framedblockslite:framed_cube",
+    "result":  {
+                   "id":  "framedblockslite:framed_wall_board",
+                   "count":  8
+               },
+    "type":  "minecraft:stonecutting"
+}

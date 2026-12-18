@@ -1,0 +1,8 @@
+{
+    "ingredient":  "framedblockslite:framed_cube",
+    "result":  {
+                   "id":  "framedblockslite:copycat_ghost_block",
+                   "count":  1
+               },
+    "type":  "minecraft:stonecutting"
+}

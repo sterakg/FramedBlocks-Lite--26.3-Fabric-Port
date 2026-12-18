@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=up":    {"model": "framedblockslite:block/framed_double_block", "uvlock": true},
+    "facing=down":  {"model": "framedblockslite:block/framed_double_block", "x": 180, "uvlock": true},
+    "facing=north": {"model": "framedblockslite:block/framed_double_block", "x": 90, "uvlock": true},
+    "facing=south": {"model": "framedblockslite:block/framed_double_block", "x": 90, "y": 180, "uvlock": true},
+    "facing=east":  {"model": "framedblockslite:block/framed_double_block", "x": 90, "y": 90, "uvlock": true},
+    "facing=west":  {"model": "framedblockslite:block/framed_double_block", "x": 90, "y": 270, "uvlock": true}
+  }
+}

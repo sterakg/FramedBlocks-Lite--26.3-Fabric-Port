@@ -1,0 +1,6 @@
+{
+    "model":  {
+                  "model":  "framedblockslite:item/framed_trapdoor",
+                  "type":  "minecraft:model"
+              }
+}

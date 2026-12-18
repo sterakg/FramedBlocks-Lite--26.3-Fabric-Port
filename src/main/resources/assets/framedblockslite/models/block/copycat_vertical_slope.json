@@ -1,0 +1,137 @@
+{
+    "parent":  "minecraft:block/block",
+    "elements":  [
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#all"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#all"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#all"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#all"
+                                              },
+                                       "east":  {
+                                                    "texture":  "#all"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#all"
+                                                }
+                                   },
+                         "from":  [
+                                      0,
+                                      0,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    16,
+                                    4
+                                ]
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#all"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#all"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#all"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#all"
+                                              },
+                                       "east":  {
+                                                    "texture":  "#all"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#all"
+                                                }
+                                   },
+                         "from":  [
+                                      0,
+                                      0,
+                                      4
+                                  ],
+                         "to":  [
+                                    12,
+                                    16,
+                                    8
+                                ]
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#all"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#all"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#all"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#all"
+                                              },
+                                       "east":  {
+                                                    "texture":  "#all"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#all"
+                                                }
+                                   },
+                         "from":  [
+                                      0,
+                                      0,
+                                      8
+                                  ],
+                         "to":  [
+                                    8,
+                                    16,
+                                    12
+                                ]
+                     },
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#all"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#all"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#all"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#all"
+                                              },
+                                       "east":  {
+                                                    "texture":  "#all"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#all"
+                                                }
+                                   },
+                         "from":  [
+                                      0,
+                                      0,
+                                      12
+                                  ],
+                         "to":  [
+                                    4,
+                                    16,
+                                    16
+                                ]
+                     }
+                 ],
+    "textures":  {
+                     "particle":  "framedblockslite:block/framed_block",
+                     "all":  "framedblockslite:block/framed_block"
+                 }
+}

@@ -1,0 +1,8 @@
+{
+    "ingredient":  "framedblockslite:framed_cube",
+    "result":  {
+                   "id":  "framedblockslite:copycat_vertical_step",
+                   "count":  2
+               },
+    "type":  "minecraft:stonecutting"
+}

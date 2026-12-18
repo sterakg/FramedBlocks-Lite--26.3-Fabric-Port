@@ -1,0 +1,66 @@
+{
+    "multipart":  [
+                      {
+                          "when":  {
+                                       "down":  "true"
+                                   },
+                          "apply":  {
+                                        "model":  "framedblockslite:block/copycat_board_face",
+                                        "uvlock":  true
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "up":  "true"
+                                   },
+                          "apply":  {
+                                        "uvlock":  true,
+                                        "model":  "framedblockslite:block/copycat_board_face",
+                                        "x":  180
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "north":  "true"
+                                   },
+                          "apply":  {
+                                        "y":  180,
+                                        "uvlock":  true,
+                                        "model":  "framedblockslite:block/copycat_board_face",
+                                        "x":  90
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "south":  "true"
+                                   },
+                          "apply":  {
+                                        "uvlock":  true,
+                                        "model":  "framedblockslite:block/copycat_board_face",
+                                        "x":  90
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "east":  "true"
+                                   },
+                          "apply":  {
+                                        "y":  270,
+                                        "uvlock":  true,
+                                        "model":  "framedblockslite:block/copycat_board_face",
+                                        "x":  90
+                                    }
+                      },
+                      {
+                          "when":  {
+                                       "west":  "true"
+                                   },
+                          "apply":  {
+                                        "y":  90,
+                                        "uvlock":  true,
+                                        "model":  "framedblockslite:block/copycat_board_face",
+                                        "x":  90
+                                    }
+                      }
+                  ]
+}

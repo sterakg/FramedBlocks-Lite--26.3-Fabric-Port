@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "axis=y":  {
+                                    "model":  "framedblockslite:block/framed_pillar",
+                                    "uvlock":  true
+                                },
+                     "axis=z":  {
+                                    "uvlock":  true,
+                                    "model":  "framedblockslite:block/framed_pillar",
+                                    "x":  90
+                                },
+                     "axis=x":  {
+                                    "y":  90,
+                                    "uvlock":  true,
+                                    "model":  "framedblockslite:block/framed_pillar",
+                                    "x":  90
+                                }
+                 }
+}

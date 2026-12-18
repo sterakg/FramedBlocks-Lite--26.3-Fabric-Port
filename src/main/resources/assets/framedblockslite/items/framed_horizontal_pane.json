@@ -1,0 +1,6 @@
+{
+    "model":  {
+                  "model":  "framedblockslite:item/framed_horizontal_pane",
+                  "type":  "minecraft:model"
+              }
+}

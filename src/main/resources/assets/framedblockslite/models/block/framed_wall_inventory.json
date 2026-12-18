@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "wall":  "framedblockslite:block/framed_block"
+                 },
+    "parent":  "minecraft:block/wall_inventory"
+}

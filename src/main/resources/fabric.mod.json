@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "framedblockslite",
+  "version": "${version}",
+  "name": "FramedBlocks Lite",
+  "description": "Lightweight native Fabric 26.3 framed blocks with dynamic block camouflage.",
+  "authors": [
+    "FramedBlocks Lite"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.framedblockslite.FramedBlocksLite"
+    ],
+    "client": [
+      "com.framedblockslite.client.FramedBlocksLiteClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

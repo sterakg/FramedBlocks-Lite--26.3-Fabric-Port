@@ -1,0 +1,13 @@
+{
+    "variants":  {
+                     "type=bottom":  {
+                                         "model":  "framedblockslite:block/framed_slab"
+                                     },
+                     "type=top":  {
+                                      "model":  "framedblockslite:block/framed_slab_top"
+                                  },
+                     "type=double":  {
+                                         "model":  "framedblockslite:block/framed_cube"
+                                     }
+                 }
+}

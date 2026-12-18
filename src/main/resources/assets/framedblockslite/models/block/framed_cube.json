@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "all":  "framedblockslite:block/framed_block"
+                 },
+    "parent":  "minecraft:block/cube_all"
+}

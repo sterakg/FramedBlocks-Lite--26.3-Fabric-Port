@@ -1,0 +1,16 @@
+{
+    "key":  {
+                "S":  "minecraft:stick",
+                "I":  "minecraft:iron_ingot"
+            },
+    "pattern":  [
+                    "II ",
+                    " S ",
+                    " S "
+                ],
+    "result":  {
+                   "id":  "framedblockslite:framed_hammer",
+                   "count":  1
+               },
+    "type":  "minecraft:crafting_shaped"
+}

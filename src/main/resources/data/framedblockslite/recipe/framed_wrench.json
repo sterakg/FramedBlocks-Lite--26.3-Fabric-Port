@@ -1,0 +1,15 @@
+{
+    "key":  {
+                "I":  "minecraft:iron_ingot"
+            },
+    "pattern":  [
+                    " I ",
+                    " II",
+                    "I  "
+                ],
+    "result":  {
+                   "id":  "framedblockslite:framed_wrench",
+                   "count":  1
+               },
+    "type":  "minecraft:crafting_shaped"
+}

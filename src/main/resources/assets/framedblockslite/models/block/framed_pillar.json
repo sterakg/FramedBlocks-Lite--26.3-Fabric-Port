@@ -1,0 +1,43 @@
+{
+    "parent":  "minecraft:block/block",
+    "elements":  [
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#all"
+                                                 },
+                                       "west":  {
+                                                    "texture":  "#all"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#all"
+                                                 },
+                                       "up":  {
+                                                  "cullface":  "up",
+                                                  "texture":  "#all"
+                                              },
+                                       "east":  {
+                                                    "texture":  "#all"
+                                                },
+                                       "down":  {
+                                                    "cullface":  "down",
+                                                    "texture":  "#all"
+                                                }
+                                   },
+                         "from":  [
+                                      4,
+                                      0,
+                                      4
+                                  ],
+                         "to":  [
+                                    12,
+                                    16,
+                                    12
+                                ]
+                     }
+                 ],
+    "textures":  {
+                     "particle":  "framedblockslite:block/framed_block",
+                     "all":  "framedblockslite:block/framed_block"
+                 }
+}

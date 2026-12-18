@@ -1,0 +1,6 @@
+{
+    "model":  {
+                  "model":  "framedblockslite:item/framed_wall_board",
+                  "type":  "minecraft:model"
+              }
+}

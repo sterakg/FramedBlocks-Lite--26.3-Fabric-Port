@@ -1,0 +1,156 @@
+{
+    "variants":  {
+                     "facing=north,layers=1":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_1",
+                                                   "uvlock":  true
+                                               },
+                     "facing=east,layers=1":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_1",
+                                                  "uvlock":  true,
+                                                  "y":  90
+                                              },
+                     "facing=south,layers=1":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_1",
+                                                   "uvlock":  true,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=1":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_1",
+                                                  "uvlock":  true,
+                                                  "y":  270
+                                              },
+                     "facing=north,layers=2":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_2",
+                                                   "uvlock":  true
+                                               },
+                     "facing=east,layers=2":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_2",
+                                                  "uvlock":  true,
+                                                  "y":  90
+                                              },
+                     "facing=south,layers=2":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_2",
+                                                   "uvlock":  true,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=2":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_2",
+                                                  "uvlock":  true,
+                                                  "y":  270
+                                              },
+                     "facing=north,layers=3":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_3",
+                                                   "uvlock":  true
+                                               },
+                     "facing=east,layers=3":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_3",
+                                                  "uvlock":  true,
+                                                  "y":  90
+                                              },
+                     "facing=south,layers=3":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_3",
+                                                   "uvlock":  true,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=3":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_3",
+                                                  "uvlock":  true,
+                                                  "y":  270
+                                              },
+                     "facing=north,layers=4":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_4",
+                                                   "uvlock":  true
+                                               },
+                     "facing=east,layers=4":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_4",
+                                                  "uvlock":  true,
+                                                  "y":  90
+                                              },
+                     "facing=south,layers=4":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_4",
+                                                   "uvlock":  true,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=4":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_4",
+                                                  "uvlock":  true,
+                                                  "y":  270
+                                              },
+                     "facing=north,layers=5":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_5",
+                                                   "uvlock":  true
+                                               },
+                     "facing=east,layers=5":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_5",
+                                                  "uvlock":  true,
+                                                  "y":  90
+                                              },
+                     "facing=south,layers=5":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_5",
+                                                   "uvlock":  true,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=5":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_5",
+                                                  "uvlock":  true,
+                                                  "y":  270
+                                              },
+                     "facing=north,layers=6":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_6",
+                                                   "uvlock":  true
+                                               },
+                     "facing=east,layers=6":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_6",
+                                                  "uvlock":  true,
+                                                  "y":  90
+                                              },
+                     "facing=south,layers=6":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_6",
+                                                   "uvlock":  true,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=6":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_6",
+                                                  "uvlock":  true,
+                                                  "y":  270
+                                              },
+                     "facing=north,layers=7":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_7",
+                                                   "uvlock":  true
+                                               },
+                     "facing=east,layers=7":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_7",
+                                                  "uvlock":  true,
+                                                  "y":  90
+                                              },
+                     "facing=south,layers=7":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_7",
+                                                   "uvlock":  true,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=7":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_7",
+                                                  "uvlock":  true,
+                                                  "y":  270
+                                              },
+                     "facing=north,layers=8":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_8",
+                                                   "uvlock":  true
+                                               },
+                     "facing=east,layers=8":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_8",
+                                                  "uvlock":  true,
+                                                  "y":  90
+                                              },
+                     "facing=south,layers=8":  {
+                                                   "model":  "framedblockslite:block/copycat_vertical_slice_8",
+                                                   "uvlock":  true,
+                                                   "y":  180
+                                               },
+                     "facing=west,layers=8":  {
+                                                  "model":  "framedblockslite:block/copycat_vertical_slice_8",
+                                                  "uvlock":  true,
+                                                  "y":  270
+                                              }
+                 }
+}

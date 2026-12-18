@@ -1,0 +1,46 @@
+{
+    "variants":  {
+                     "facing=north,half=bottom":  {
+                                                      "model":  "framedblockslite:block/framed_slab_edge",
+                                                      "uvlock":  true
+                                                  },
+                     "facing=north,half=top":  {
+                                                   "model":  "framedblockslite:block/framed_slab_edge",
+                                                   "uvlock":  true,
+                                                   "x":  180,
+                                                   "y":  180
+                                               },
+                     "facing=east,half=bottom":  {
+                                                     "model":  "framedblockslite:block/framed_slab_edge",
+                                                     "uvlock":  true,
+                                                     "y":  90
+                                                 },
+                     "facing=east,half=top":  {
+                                                  "model":  "framedblockslite:block/framed_slab_edge",
+                                                  "uvlock":  true,
+                                                  "x":  180,
+                                                  "y":  270
+                                              },
+                     "facing=south,half=bottom":  {
+                                                      "model":  "framedblockslite:block/framed_slab_edge",
+                                                      "uvlock":  true,
+                                                      "y":  180
+                                                  },
+                     "facing=south,half=top":  {
+                                                   "model":  "framedblockslite:block/framed_slab_edge",
+                                                   "uvlock":  true,
+                                                   "x":  180
+                                               },
+                     "facing=west,half=bottom":  {
+                                                     "model":  "framedblockslite:block/framed_slab_edge",
+                                                     "uvlock":  true,
+                                                     "y":  270
+                                                 },
+                     "facing=west,half=top":  {
+                                                  "model":  "framedblockslite:block/framed_slab_edge",
+                                                  "uvlock":  true,
+                                                  "x":  180,
+                                                  "y":  90
+                                              }
+                 }
+}

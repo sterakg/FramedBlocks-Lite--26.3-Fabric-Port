@@ -1,0 +1,7 @@
+{
+    "replace":  false,
+    "values":  [
+                   "framedblockslite:framed_trapdoor",
+                   "framedblockslite:copycat_iron_trapdoor"
+               ]
+}

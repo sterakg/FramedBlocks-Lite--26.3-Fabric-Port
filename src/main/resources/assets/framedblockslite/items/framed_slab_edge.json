@@ -1,0 +1,6 @@
+{
+    "model":  {
+                  "model":  "framedblockslite:item/framed_slab_edge",
+                  "type":  "minecraft:model"
+              }
+}

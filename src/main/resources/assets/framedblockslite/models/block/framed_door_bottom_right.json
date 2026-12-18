@@ -1,0 +1,7 @@
+{
+    "textures":  {
+                     "top":  "framedblockslite:block/framed_block",
+                     "bottom":  "framedblockslite:block/framed_block"
+                 },
+    "parent":  "minecraft:block/door_bottom_right"
+}

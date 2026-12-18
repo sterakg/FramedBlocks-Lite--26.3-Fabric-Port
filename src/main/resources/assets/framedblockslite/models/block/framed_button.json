@@ -1,0 +1,6 @@
+{
+    "textures":  {
+                     "texture":  "framedblockslite:block/framed_block"
+                 },
+    "parent":  "minecraft:block/button"
+}

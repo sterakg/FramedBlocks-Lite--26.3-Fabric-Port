@@ -1,0 +1,46 @@
+{
+    "parent":  "minecraft:block/block",
+    "elements":  [
+                     {
+                         "faces":  {
+                                       "north":  {
+                                                     "cullface":  "north",
+                                                     "texture":  "#all"
+                                                 },
+                                       "west":  {
+                                                    "cullface":  "west",
+                                                    "texture":  "#all"
+                                                },
+                                       "south":  {
+                                                     "texture":  "#all"
+                                                 },
+                                       "up":  {
+                                                  "cullface":  "up",
+                                                  "texture":  "#all"
+                                              },
+                                       "east":  {
+                                                    "cullface":  "east",
+                                                    "texture":  "#all"
+                                                },
+                                       "down":  {
+                                                    "cullface":  "down",
+                                                    "texture":  "#all"
+                                                }
+                                   },
+                         "from":  [
+                                      0,
+                                      0,
+                                      0
+                                  ],
+                         "to":  [
+                                    16,
+                                    16,
+                                    8
+                                ]
+                     }
+                 ],
+    "textures":  {
+                     "particle":  "framedblockslite:block/framed_block",
+                     "all":  "framedblockslite:block/framed_block"
+                 }
+}

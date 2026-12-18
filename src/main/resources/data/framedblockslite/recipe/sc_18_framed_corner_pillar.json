@@ -1,0 +1,8 @@
+{
+    "ingredient":  "framedblockslite:framed_cube",
+    "result":  {
+                   "id":  "framedblockslite:framed_corner_pillar",
+                   "count":  2
+               },
+    "type":  "minecraft:stonecutting"
+}
